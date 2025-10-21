@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>CyBoard - Find Your Perfect Boarding House</title>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo">
+                <h1>CyBoard</h1>
+                <p>Find Your Perfect Boarding House</p>
+            </div>
+
+            <div class="search-section">
+                <h3>🔍 Search & Filter</h3>
+                <div class="search-controls">
+                    <select>
+                        <option>All Locations</option>
+                        <option>Molo District</option>
+                        <option>South San Jose</option>
+                    </select>
+
+                    <select>
+                        <option>All Prices</option>
+                        <option>Budget (₱2000-4000)</option>
+                        <option>Standard (₱4000-6000)</option>
+                        <option>Premium (₱6000+)</option>
+                    </select>
+
+                    <input type="text" placeholder="Search boarding houses...">
+                </div>
+            </div>
+
+            <div class="boarding-house-list">
+                <div class="bh-card" data-name="Jalandoni's Boarding House">
+                    <h4>Jalandoni's Boarding House</h4>
+                    <div class="price">₱3,500/month</div>
+                    <div class="details">
+                        152 Lopez Jaena St, Jaro, Iloilo City, 5000 Iloilo<br>👥 15 rooms available
+                    </div>
+                    <div class="amenities">
+                        <span class="amenity-tag">WiFi</span>
+                        <span class="amenity-tag">AC</span>
+                        <span class="amenity-tag">Parking</span>
+                    </div>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62720.95210726883!2d122.50602026079926!3d10.729893859877235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33aee4d9f620d7df%3A0x92efd1c7c3bf40d5!2sJalandoni&#39;s%20Boarding%20House%20-%20Jaro%20Iloilo%20City!5e0!3m2!1sen!2sph!4v1758019123134!5m2!1sen!2sph"
+                        width="0" height="0" style="display: none;"></iframe>
+                </div>
+
+                <div class="bh-card" data-name="St Matthews Boarding House">
+                    <h4>St Matthews Boarding House</h4>
+                    <div class="price">₱4,200/month</div>
+                    <div class="details">
+                        MGWX+433, Molo, Iloilo City, Iloilo<br>👥 8 rooms available
+                    </div>
+                    <div class="amenities">
+                        <span class="amenity-tag">WiFi</span>
+                        <span class="amenity-tag">Kitchen</span>
+                        <span class="amenity-tag">Laundry</span>
+                    </div>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62720.953231403095!2d122.50584854899888!3d10.72988844066058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33aee5ca3e428f51%3A0xc923572fbae232c4!2sSt%20Matthews%20Boarding%20House!5e0!3m2!1sen!2sph!4v1758020665372!5m2!1sen!2sph"
+                        width="0" height="0" style="display: none;"></iframe>
+                </div>
+
+                <div class="bh-card" data-name="Pogi Boarding House">
+                    <h4>Pogi Boarding House</h4>
+                    <div class="price">₱5,800/month</div>
+                    <div class="details">
+                        M.H. Del Pilar St, Jaro, Iloilo City, 5000 Iloilo<br>👥 12 rooms available
+                    </div>
+                    <div class="amenities">
+                        <span class="amenity-tag">WiFi</span>
+                        <span class="amenity-tag">AC</span>
+                        <span class="amenity-tag">Security</span>
+                        <span class="amenity-tag">Gym</span>
+                    </div>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d54292.611348701896!2d122.48455425954653!3d10.70014127744619!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33aee5cff1e5e777%3A0xd2d477b06c128dea!2sPogi%20Boarding%20House!5e0!3m2!1sen!2sph!4v1758020988058!5m2!1sen!2sph"
+                        width="0" height="0" style="display: none;"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="header">
+                <h1>Welcome to CyBoard</h1>
+                <p>Discover the perfect boarding house in Iloilo City. Browse locations, compare prices, and find your
+                    ideal home away from home.</p>
+            </div>
+
+            <div class="map-container">
+                <div class="map-header">
+                    <h3 id="map-title">Iloilo City</h3>
+                </div>
+
+                <div class="map-display">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62720.950983133545!2d122.5061!3d10.7298!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33aee56fe538d781%3A0xe8250cd6bc30a488!2sIloilo%20City!5e0!3m2!1sen!2sph!4v1758018393196!5m2!1sen!2sph"
+                        width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <div class="stats-bar">
+                <div class="stat">
+                    <span class="stat-number">150+</span>
+                    <span class="stat-label">Boarding Houses</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">2,500+</span>
+                    <span class="stat-label">Happy Tenants</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">98%</span>
+                    <span class="stat-label">Satisfaction Rate</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Support</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const bhCards = document.querySelectorAll(".bh-card");
+        const mapFrame = document.querySelector(".map-display iframe");
+        const mapTitle = document.getElementById("map-title");
+
+        bhCards.forEach(card => {
+            card.addEventListener("click", () => {
+                const iframe = card.querySelector("iframe");
+                const mapUrl = iframe ? iframe.src : "";
+                const bhName = card.getAttribute("data-name");
+
+                if (mapUrl) {
+                    mapFrame.src = mapUrl;
+                    mapTitle.textContent = bhName;
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
